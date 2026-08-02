@@ -2,6 +2,9 @@
 
 IoT-based Smart Attendance System using RFID, Arduino, Firebase, and Flutter
 
+🌐 Featured on Arduino Project Hub:
+[RFID Smart Attendance System using Arduino and Firebase](https://projecthub.arduino.cc/avaiya/rfid-smart-attendance-system-using-arduino-and-firebase-2852f5)
+
 ## 🔥 Features
 
 - RFID-based attendance tracking

@@ -7,8 +7,6 @@ Real-time student attendance tracking using RFID cards. When a student scans the
 
 ## System Overview
 
-
-
 ```
 [Student scans card]
       ↓
